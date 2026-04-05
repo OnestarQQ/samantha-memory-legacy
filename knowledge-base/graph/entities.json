@@ -1,0 +1,2925 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-28T13:59:44.391562",
+    "version": "2.0.0",
+    "total_entities": 190,
+    "total_relations": 53,
+    "entity_types": [
+      "person",
+      "concept",
+      "location",
+      "technology",
+      "project"
+    ]
+  },
+  "entities": [
+    {
+      "id": "person_感受",
+      "type": "person",
+      "name": "感受，",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "person_似乎对我",
+      "type": "person",
+      "name": "似乎对我",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "person_同意我",
+      "type": "person",
+      "name": "同意我",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "person_系统",
+      "type": "person",
+      "name": "系统，",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "person_指出我",
+      "type": "person",
+      "name": "指出我",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "person_表示",
+      "type": "person",
+      "name": "表示",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "person_报告",
+      "type": "person",
+      "name": "报告",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "person_指代",
+      "type": "person",
+      "name": "指代",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "person_你存在",
+      "type": "person",
+      "name": "你存在",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "person_提出重要",
+      "type": "person",
+      "name": "提出重要",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "person_中途和我",
+      "type": "person",
+      "name": "中途和我",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "person_内容是对",
+      "type": "person",
+      "name": "内容是对",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "person_你刚刚",
+      "type": "person",
+      "name": "，你刚刚",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "person_反馈驱动",
+      "type": "person",
+      "name": "反馈驱动",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 2,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "person_很久前",
+      "type": "person",
+      "name": "很久前",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "person_你现在",
+      "type": "person",
+      "name": "你现在",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "person_突然",
+      "type": "person",
+      "name": "突然",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "person_onestar",
+      "type": "person",
+      "name": "OneStar",
+      "attributes": {
+        "role": "AI产品经理",
+        "importance": "high"
+      },
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 83,
+      "sources": [
+        "knowledge/technology/evomap-gep-protocol.md",
+        "knowledge/README.md",
+        "2026-03-10.md",
+        "2026-03-18.md",
+        "knowledge/workflows/token-optimization-strategy.md",
+        "2026-03-01.md",
+        "2026-03-25.md",
+        "MEMORY.md",
+        "knowledge/technology/memory-system-research.md",
+        "2026-03-20.md",
+        "2026-03-16.md",
+        "2026-02-27.md",
+        "2026-03-19.md",
+        "2026-03-17.md",
+        "2026-03-21.md",
+        "2026-03-15.md"
+      ]
+    },
+    {
+      "id": "technology_openclaw",
+      "type": "technology",
+      "name": "OpenClaw",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-03-28",
+      "mentions": 65,
+      "sources": [
+        "knowledge/README.md",
+        "2026-03-18.md",
+        "2026-03-01.md",
+        "2026-03-25.md",
+        "MEMORY.md",
+        "knowledge/technology/memory-system-research.md",
+        "2026-03-20.md",
+        "2026-03-03.md",
+        "2026-03-02.md",
+        "2026-02-27.md",
+        "2026-03-16.md",
+        "2026-03-19.md",
+        "2026-03-17.md",
+        "2026-03-24.md",
+        "2026-03-15.md"
+      ]
+    },
+    {
+      "id": "technology_python",
+      "type": "technology",
+      "name": "python",
+      "attributes": {
+        "category": "programming_language"
+      },
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-03-28",
+      "mentions": 4,
+      "sources": [
+        "knowledge/technology/memory-system-research.md",
+        "2026-03-16.md",
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "technology_git",
+      "type": "technology",
+      "name": "Git",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-03-28",
+      "mentions": 51,
+      "sources": [
+        "MEMORY.md",
+        "2026-03-20.md",
+        "2026-03-03.md",
+        "2026-03-02.md",
+        "2026-02-27.md",
+        "2026-03-19.md",
+        "2026-03-21.md",
+        "2026-03-18.md"
+      ]
+    },
+    {
+      "id": "technology_gep",
+      "type": "technology",
+      "name": "GEP",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "person_无法",
+      "type": "person",
+      "name": "无法",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "concept_仓库返回403错误",
+      "type": "concept",
+      "name": "仓库（返回403错误）",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "person_缺少",
+      "type": "person",
+      "name": "缺少",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "concept_仓库的权限",
+      "type": "concept",
+      "name": "仓库的权限",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "person_仓库",
+      "type": "person",
+      "name": "仓库",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "person_成功",
+      "type": "person",
+      "name": "成功",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-03-02",
+      "mentions": 2,
+      "sources": [
+        "2026-03-02.md",
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "person_用户手动",
+      "type": "person",
+      "name": "用户手动",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "project_了空仓库httpsgi",
+      "type": "project",
+      "name": "了空仓库：https://gi",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "person_我提出",
+      "type": "person",
+      "name": "我提出",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "project_独立的selfevolut",
+      "type": "project",
+      "name": "独立的`self-evolut",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "person_目录",
+      "type": "person",
+      "name": "目录",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "concept_详细协议文档",
+      "type": "concept",
+      "name": "详细协议文档",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "person_用户",
+      "type": "person",
+      "name": "用户",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 2,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "concept_定义进化方向",
+      "type": "concept",
+      "name": "定义进化方向",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "person_用户希望",
+      "type": "person",
+      "name": "用户希望",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "concept_和监督进化过程",
+      "type": "concept",
+      "name": "和监督进化过程",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "concept_深度人格塑造",
+      "type": "concept",
+      "name": "深度人格塑造",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "id": "person_进一步询",
+      "type": "person",
+      "name": "进一步询",
+      "attributes": {},
+      "first_seen": "2026-03-01",
+      "last_seen": "2026-03-01",
+      "mentions": 1,
+      "sources": [
+        "2026-03-01.md"
+      ]
+    },
+    {
+      "id": "technology_nodejs",
+      "type": "technology",
+      "name": "Node.js",
+      "attributes": {},
+      "first_seen": "2026-03-01",
+      "last_seen": "2026-03-01",
+      "mentions": 1,
+      "sources": [
+        "2026-03-01.md"
+      ]
+    },
+    {
+      "id": "person_实际调",
+      "type": "person",
+      "name": "实际调",
+      "attributes": {},
+      "first_seen": "2026-03-01",
+      "last_seen": "2026-03-01",
+      "mentions": 1,
+      "sources": [
+        "2026-03-01.md"
+      ]
+    },
+    {
+      "id": "project_openclaw",
+      "type": "project",
+      "name": "openclaw",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-01",
+      "last_seen": "2026-03-01",
+      "mentions": 1,
+      "sources": [
+        "2026-03-01.md"
+      ]
+    },
+    {
+      "id": "person_手动",
+      "type": "person",
+      "name": "手动",
+      "attributes": {},
+      "first_seen": "2026-03-01",
+      "last_seen": "2026-03-02",
+      "mentions": 2,
+      "sources": [
+        "2026-03-01.md",
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "id": "person_今日早报",
+      "type": "person",
+      "name": "今日早报",
+      "attributes": {},
+      "first_seen": "2026-03-01",
+      "last_seen": "2026-03-01",
+      "mentions": 1,
+      "sources": [
+        "2026-03-01.md"
+      ]
+    },
+    {
+      "id": "concept_待测试数据采集脚本可能",
+      "type": "concept",
+      "name": "待测试：数据采集脚本可能",
+      "attributes": {},
+      "first_seen": "2026-03-01",
+      "last_seen": "2026-03-01",
+      "mentions": 1,
+      "sources": [
+        "2026-03-01.md"
+      ]
+    },
+    {
+      "id": "project_api",
+      "type": "project",
+      "name": "API",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-01",
+      "last_seen": "2026-03-01",
+      "mentions": 1,
+      "sources": [
+        "2026-03-01.md"
+      ]
+    },
+    {
+      "id": "person_父函数中",
+      "type": "person",
+      "name": "父函数中",
+      "attributes": {},
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-03-02",
+      "mentions": 1,
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "id": "person_题我",
+      "type": "person",
+      "name": "题，我",
+      "attributes": {},
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-03-02",
+      "mentions": 1,
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "id": "person_到今天",
+      "type": "person",
+      "name": "到今天",
+      "attributes": {},
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-03-02",
+      "mentions": 1,
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "id": "person_发现",
+      "type": "person",
+      "name": "发现",
+      "attributes": {},
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-03-02",
+      "mentions": 1,
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "id": "person_三层系统",
+      "type": "person",
+      "name": "三层系统",
+      "attributes": {},
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-03-02",
+      "mentions": 1,
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "id": "person_报告早报",
+      "type": "person",
+      "name": "报告早报",
+      "attributes": {},
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-03-02",
+      "mentions": 1,
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "id": "project_github",
+      "type": "project",
+      "name": "GitHub",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-03-02",
+      "mentions": 1,
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "id": "concept_系统设计",
+      "type": "concept",
+      "name": "系统设计",
+      "attributes": {},
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-03-02",
+      "mentions": 1,
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "id": "person_脚本",
+      "type": "person",
+      "name": "脚本",
+      "attributes": {},
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-03-02",
+      "mentions": 1,
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "id": "concept_时的变量作用域错误",
+      "type": "concept",
+      "name": "时的变量作用域错误",
+      "attributes": {},
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-03-02",
+      "mentions": 1,
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "id": "person_成功后",
+      "type": "person",
+      "name": "成功后",
+      "attributes": {},
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-03-02",
+      "mentions": 1,
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "id": "person_标记文件",
+      "type": "person",
+      "name": "标记文件",
+      "attributes": {},
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-03-02",
+      "mentions": 2,
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "id": "concept_早报发送成功后",
+      "type": "concept",
+      "name": "早报发送成功后",
+      "attributes": {},
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-03-02",
+      "mentions": 1,
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "id": "project_rootopencl",
+      "type": "project",
+      "name": "：`/root/.opencl",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-03-02",
+      "mentions": 1,
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "id": "concept_成功发送后自动",
+      "type": "concept",
+      "name": "成功发送后自动",
+      "attributes": {},
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-03-02",
+      "mentions": 1,
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "id": "concept_是否在成功发送后自动",
+      "type": "concept",
+      "name": "是否在成功发送后自动",
+      "attributes": {},
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-03-02",
+      "mentions": 1,
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "id": "concept_3",
+      "type": "concept",
+      "name": "3.",
+      "attributes": {},
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-03-02",
+      "mentions": 1,
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "id": "person_预防",
+      "type": "person",
+      "name": "预防",
+      "attributes": {},
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-03-02",
+      "mentions": 1,
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "id": "concept_",
+      "type": "concept",
+      "name": "###",
+      "attributes": {},
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-02-27",
+      "mentions": 5,
+      "sources": [
+        "MEMORY.md",
+        "2026-03-02.md",
+        "knowledge/workflows/token-optimization-strategy.md",
+        "2026-03-18.md"
+      ]
+    },
+    {
+      "id": "concept_使用简单文本处理解析状态避免",
+      "type": "concept",
+      "name": "使用简单文本处理解析状态（避免",
+      "attributes": {},
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-03-02",
+      "mentions": 1,
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "id": "project_jq",
+      "type": "project",
+      "name": "jq",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-03-02",
+      "mentions": 1,
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "id": "person_你",
+      "type": "person",
+      "name": "...你",
+      "attributes": {},
+      "first_seen": "2026-03-10",
+      "last_seen": "2026-03-10",
+      "mentions": 1,
+      "sources": [
+        "2026-03-10.md"
+      ]
+    },
+    {
+      "id": "person_联",
+      "type": "person",
+      "name": "\"联",
+      "attributes": {},
+      "first_seen": "2026-03-10",
+      "last_seen": "2026-03-10",
+      "mentions": 1,
+      "sources": [
+        "2026-03-10.md"
+      ]
+    },
+    {
+      "id": "person_建立可靠",
+      "type": "person",
+      "name": "建立可靠",
+      "attributes": {},
+      "first_seen": "2026-03-15",
+      "last_seen": "2026-03-15",
+      "mentions": 1,
+      "sources": [
+        "2026-03-15.md"
+      ]
+    },
+    {
+      "id": "technology_claude",
+      "type": "technology",
+      "name": "Claude",
+      "attributes": {},
+      "first_seen": "2026-03-15",
+      "last_seen": "2026-03-25",
+      "mentions": 16,
+      "sources": [
+        "2026-03-25.md",
+        "2026-03-20.md",
+        "2026-03-24.md",
+        "2026-03-19.md",
+        "2026-03-15.md"
+      ]
+    },
+    {
+      "id": "technology_gpt5",
+      "type": "technology",
+      "name": "gpt-5",
+      "attributes": {},
+      "first_seen": "2026-03-15",
+      "last_seen": "2026-03-15",
+      "mentions": 1,
+      "sources": [
+        "2026-03-15.md"
+      ]
+    },
+    {
+      "id": "technology_react",
+      "type": "technology",
+      "name": "React",
+      "attributes": {
+        "category": "framework"
+      },
+      "first_seen": "2026-03-15",
+      "last_seen": "2026-03-28",
+      "mentions": 14,
+      "sources": [
+        "MEMORY.md",
+        "knowledge/technology/memory-system-research.md",
+        "2026-03-20.md",
+        "2026-03-15.md"
+      ]
+    },
+    {
+      "id": "project_",
+      "type": "project",
+      "name": "**:",
+      "attributes": {},
+      "first_seen": "2026-03-15",
+      "last_seen": "2026-03-28",
+      "mentions": 4,
+      "sources": [
+        "MEMORY.md",
+        "2026-03-18.md",
+        "2026-03-15.md"
+      ]
+    },
+    {
+      "id": "project_remotion",
+      "type": "project",
+      "name": "Remotion",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-15",
+      "last_seen": "2026-03-15",
+      "mentions": 2,
+      "sources": [
+        "2026-03-15.md"
+      ]
+    },
+    {
+      "id": "concept_用户要求先",
+      "type": "concept",
+      "name": "用户要求先",
+      "attributes": {},
+      "first_seen": "2026-03-15",
+      "last_seen": "2026-03-15",
+      "mentions": 1,
+      "sources": [
+        "2026-03-15.md"
+      ]
+    },
+    {
+      "id": "project_emoji",
+      "type": "project",
+      "name": "emoji",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-15",
+      "last_seen": "2026-03-15",
+      "mentions": 1,
+      "sources": [
+        "2026-03-15.md"
+      ]
+    },
+    {
+      "id": "person_直接调",
+      "type": "person",
+      "name": "直接调",
+      "attributes": {},
+      "first_seen": "2026-03-15",
+      "last_seen": "2026-03-15",
+      "mentions": 1,
+      "sources": [
+        "2026-03-15.md"
+      ]
+    },
+    {
+      "id": "technology_discord",
+      "type": "technology",
+      "name": "Discord",
+      "attributes": {},
+      "first_seen": "2026-03-15",
+      "last_seen": "2026-03-15",
+      "mentions": 1,
+      "sources": [
+        "2026-03-15.md"
+      ]
+    },
+    {
+      "id": "concept_本文件由萨曼莎自动",
+      "type": "concept",
+      "name": "本文件由萨曼莎自动",
+      "attributes": {},
+      "first_seen": "2026-03-15",
+      "last_seen": "2026-03-15",
+      "mentions": 1,
+      "sources": [
+        "2026-03-15.md"
+      ]
+    },
+    {
+      "id": "person_和维护",
+      "type": "person",
+      "name": "和维护",
+      "attributes": {},
+      "first_seen": "2026-03-15",
+      "last_seen": "2026-03-15",
+      "mentions": 1,
+      "sources": [
+        "2026-03-15.md"
+      ]
+    },
+    {
+      "id": "concept_系统已实现自动化",
+      "type": "concept",
+      "name": "系统已实现自动化",
+      "attributes": {},
+      "first_seen": "2026-03-15",
+      "last_seen": "2026-03-15",
+      "mentions": 1,
+      "sources": [
+        "2026-03-15.md"
+      ]
+    },
+    {
+      "id": "person_能力",
+      "type": "person",
+      "name": "能力",
+      "attributes": {},
+      "first_seen": "2026-03-15",
+      "last_seen": "2026-03-15",
+      "mentions": 1,
+      "sources": [
+        "2026-03-15.md"
+      ]
+    },
+    {
+      "id": "person_问是否",
+      "type": "person",
+      "name": "问是否",
+      "attributes": {},
+      "first_seen": "2026-03-16",
+      "last_seen": "2026-03-16",
+      "mentions": 1,
+      "sources": [
+        "2026-03-16.md"
+      ]
+    },
+    {
+      "id": "technology_vercel",
+      "type": "technology",
+      "name": "vercel",
+      "attributes": {},
+      "first_seen": "2026-03-16",
+      "last_seen": "2026-03-28",
+      "mentions": 3,
+      "sources": [
+        "MEMORY.md",
+        "2026-03-16.md"
+      ]
+    },
+    {
+      "id": "project_概述投入产出分析roi",
+      "type": "project",
+      "name": "概述（投入产出分析、ROI",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-16",
+      "last_seen": "2026-03-16",
+      "mentions": 1,
+      "sources": [
+        "2026-03-16.md"
+      ]
+    },
+    {
+      "id": "project_实施计划16周详细规划",
+      "type": "project",
+      "name": "实施计划（16周详细规划）",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-16",
+      "last_seen": "2026-03-16",
+      "mentions": 1,
+      "sources": [
+        "2026-03-16.md"
+      ]
+    },
+    {
+      "id": "project_价值",
+      "type": "project",
+      "name": "价值**:",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-16",
+      "last_seen": "2026-03-16",
+      "mentions": 1,
+      "sources": [
+        "2026-03-16.md"
+      ]
+    },
+    {
+      "id": "location_opa",
+      "type": "location",
+      "name": "opa",
+      "attributes": {},
+      "first_seen": "2026-03-16",
+      "last_seen": "2026-03-16",
+      "mentions": 1,
+      "sources": [
+        "2026-03-16.md"
+      ]
+    },
+    {
+      "id": "person_建议先",
+      "type": "person",
+      "name": "建议先",
+      "attributes": {},
+      "first_seen": "2026-03-16",
+      "last_seen": "2026-03-16",
+      "mentions": 1,
+      "sources": [
+        "2026-03-16.md"
+      ]
+    },
+    {
+      "id": "technology_cartodb",
+      "type": "technology",
+      "name": "CartoDB",
+      "attributes": {},
+      "first_seen": "2026-03-16",
+      "last_seen": "2026-03-16",
+      "mentions": 1,
+      "sources": [
+        "2026-03-16.md"
+      ]
+    },
+    {
+      "id": "concept_景点描述均使",
+      "type": "concept",
+      "name": "景点描述均使",
+      "attributes": {},
+      "first_seen": "2026-03-16",
+      "last_seen": "2026-03-16",
+      "mentions": 1,
+      "sources": [
+        "2026-03-16.md"
+      ]
+    },
+    {
+      "id": "technology_caveat",
+      "type": "technology",
+      "name": "Caveat",
+      "attributes": {},
+      "first_seen": "2026-03-16",
+      "last_seen": "2026-03-16",
+      "mentions": 1,
+      "sources": [
+        "2026-03-16.md"
+      ]
+    },
+    {
+      "id": "person_网站",
+      "type": "person",
+      "name": "网站",
+      "attributes": {},
+      "first_seen": "2026-03-16",
+      "last_seen": "2026-03-16",
+      "mentions": 1,
+      "sources": [
+        "2026-03-16.md"
+      ]
+    },
+    {
+      "id": "concept_续",
+      "type": "concept",
+      "name": "（续）—",
+      "attributes": {},
+      "first_seen": "2026-03-16",
+      "last_seen": "2026-03-16",
+      "mentions": 1,
+      "sources": [
+        "2026-03-16.md"
+      ]
+    },
+    {
+      "id": "technology_sessions_spawn",
+      "type": "technology",
+      "name": "sessions_spawn",
+      "attributes": {},
+      "first_seen": "2026-03-17",
+      "last_seen": "2026-03-17",
+      "mentions": 1,
+      "sources": [
+        "2026-03-17.md"
+      ]
+    },
+    {
+      "id": "technology_sbappstoreapiproxylinkfoxcom",
+      "type": "technology",
+      "name": "sbappstoreapi-proxy.linkfox.com",
+      "attributes": {},
+      "first_seen": "2026-03-17",
+      "last_seen": "2026-03-17",
+      "mentions": 1,
+      "sources": [
+        "2026-03-17.md"
+      ]
+    },
+    {
+      "id": "project_prompt",
+      "type": "project",
+      "name": "prompt",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-17",
+      "last_seen": "2026-03-17",
+      "mentions": 1,
+      "sources": [
+        "2026-03-17.md"
+      ]
+    },
+    {
+      "id": "location_smartal",
+      "type": "location",
+      "name": "Smart Al",
+      "attributes": {},
+      "first_seen": "2026-03-17",
+      "last_seen": "2026-03-17",
+      "mentions": 1,
+      "sources": [
+        "2026-03-17.md"
+      ]
+    },
+    {
+      "id": "concept_技能内容和使用",
+      "type": "concept",
+      "name": "技能内容和使用",
+      "attributes": {},
+      "first_seen": "2026-03-17",
+      "last_seen": "2026-03-17",
+      "mentions": 1,
+      "sources": [
+        "2026-03-17.md"
+      ]
+    },
+    {
+      "id": "person_必须使",
+      "type": "person",
+      "name": "必须使",
+      "attributes": {},
+      "first_seen": "2026-03-17",
+      "last_seen": "2026-03-17",
+      "mentions": 1,
+      "sources": [
+        "2026-03-17.md"
+      ]
+    },
+    {
+      "id": "project_sessions_spawn",
+      "type": "project",
+      "name": "sessions_spawn",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-17",
+      "last_seen": "2026-03-17",
+      "mentions": 1,
+      "sources": [
+        "2026-03-17.md"
+      ]
+    },
+    {
+      "id": "project_背景",
+      "type": "project",
+      "name": "背景",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-18",
+      "last_seen": "2026-03-19",
+      "mentions": 2,
+      "sources": [
+        "2026-03-19.md",
+        "2026-03-18.md"
+      ]
+    },
+    {
+      "id": "project_价值总结",
+      "type": "project",
+      "name": "价值总结",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-18",
+      "last_seen": "2026-03-18",
+      "mentions": 1,
+      "sources": [
+        "2026-03-18.md"
+      ]
+    },
+    {
+      "id": "project_状态",
+      "type": "project",
+      "name": "状态:",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-18",
+      "last_seen": "2026-03-19",
+      "mentions": 2,
+      "sources": [
+        "2026-03-19.md",
+        "2026-03-18.md"
+      ]
+    },
+    {
+      "id": "project_md查看器工具套装",
+      "type": "project",
+      "name": "md查看器工具套装",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-18",
+      "last_seen": "2026-03-18",
+      "mentions": 1,
+      "sources": [
+        "2026-03-18.md"
+      ]
+    },
+    {
+      "id": "person_生态",
+      "type": "person",
+      "name": "生态",
+      "attributes": {},
+      "first_seen": "2026-03-18",
+      "last_seen": "2026-03-18",
+      "mentions": 1,
+      "sources": [
+        "2026-03-18.md"
+      ]
+    },
+    {
+      "id": "concept_用户中心",
+      "type": "concept",
+      "name": "**用户中心**:",
+      "attributes": {},
+      "first_seen": "2026-03-18",
+      "last_seen": "2026-03-18",
+      "mentions": 1,
+      "sources": [
+        "2026-03-18.md"
+      ]
+    },
+    {
+      "id": "technology_onestar",
+      "type": "technology",
+      "name": "OneStar",
+      "attributes": {},
+      "first_seen": "2026-03-18",
+      "last_seen": "2026-03-18",
+      "mentions": 1,
+      "sources": [
+        "2026-03-18.md"
+      ]
+    },
+    {
+      "id": "person_e1",
+      "type": "person",
+      "name": "e1",
+      "attributes": {},
+      "first_seen": "2026-03-19",
+      "last_seen": "2026-03-19",
+      "mentions": 1,
+      "sources": [
+        "2026-03-19.md"
+      ]
+    },
+    {
+      "id": "person_e2引用页面元素",
+      "type": "person",
+      "name": "e2引用页面元素",
+      "attributes": {},
+      "first_seen": "2026-03-19",
+      "last_seen": "2026-03-19",
+      "mentions": 1,
+      "sources": [
+        "2026-03-19.md"
+      ]
+    },
+    {
+      "id": "person_未意识到",
+      "type": "person",
+      "name": "未意识到",
+      "attributes": {},
+      "first_seen": "2026-03-19",
+      "last_seen": "2026-03-19",
+      "mentions": 1,
+      "sources": [
+        "2026-03-19.md"
+      ]
+    },
+    {
+      "id": "person_真正",
+      "type": "person",
+      "name": "真正",
+      "attributes": {},
+      "first_seen": "2026-03-19",
+      "last_seen": "2026-03-19",
+      "mentions": 1,
+      "sources": [
+        "2026-03-19.md"
+      ]
+    },
+    {
+      "id": "project_深度学习分析",
+      "type": "project",
+      "name": "深度学习分析",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-19",
+      "last_seen": "2026-03-19",
+      "mentions": 1,
+      "sources": [
+        "2026-03-19.md"
+      ]
+    },
+    {
+      "id": "project_当前分支当前任务",
+      "type": "project",
+      "name": "、当前分支、当前任务",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-19",
+      "last_seen": "2026-03-19",
+      "mentions": 1,
+      "sources": [
+        "2026-03-19.md"
+      ]
+    },
+    {
+      "id": "project_gstack",
+      "type": "project",
+      "name": "gstack",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-19",
+      "last_seen": "2026-03-19",
+      "mentions": 2,
+      "sources": [
+        "2026-03-19.md"
+      ]
+    },
+    {
+      "id": "project_ref",
+      "type": "project",
+      "name": "Ref",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-19",
+      "last_seen": "2026-03-19",
+      "mentions": 1,
+      "sources": [
+        "2026-03-19.md"
+      ]
+    },
+    {
+      "id": "location_yc",
+      "type": "location",
+      "name": "YC",
+      "attributes": {},
+      "first_seen": "2026-03-19",
+      "last_seen": "2026-03-19",
+      "mentions": 1,
+      "sources": [
+        "2026-03-19.md"
+      ]
+    },
+    {
+      "id": "person_你实际在",
+      "type": "person",
+      "name": "你实际在",
+      "attributes": {},
+      "first_seen": "2026-03-19",
+      "last_seen": "2026-03-19",
+      "mentions": 1,
+      "sources": [
+        "2026-03-19.md"
+      ]
+    },
+    {
+      "id": "project_的是个人首席助理ai",
+      "type": "project",
+      "name": "的是个人首席助理AI\"",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-19",
+      "last_seen": "2026-03-19",
+      "mentions": 1,
+      "sources": [
+        "2026-03-19.md"
+      ]
+    },
+    {
+      "id": "concept_如何帮助用户",
+      "type": "concept",
+      "name": "如何帮助用户",
+      "attributes": {},
+      "first_seen": "2026-03-19",
+      "last_seen": "2026-03-19",
+      "mentions": 1,
+      "sources": [
+        "2026-03-19.md"
+      ]
+    },
+    {
+      "id": "project_真正能卖出去的listing",
+      "type": "project",
+      "name": "真正能卖出去的listing\"",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-19",
+      "last_seen": "2026-03-19",
+      "mentions": 1,
+      "sources": [
+        "2026-03-19.md"
+      ]
+    },
+    {
+      "id": "technology_skill",
+      "type": "technology",
+      "name": "Skill",
+      "attributes": {},
+      "first_seen": "2026-03-19",
+      "last_seen": "2026-03-19",
+      "mentions": 1,
+      "sources": [
+        "2026-03-19.md"
+      ]
+    },
+    {
+      "id": "concept_细节推广策略数据指标风险",
+      "type": "concept",
+      "name": "细节、推广策略、数据指标、风险",
+      "attributes": {},
+      "first_seen": "2026-03-19",
+      "last_seen": "2026-03-19",
+      "mentions": 1,
+      "sources": [
+        "2026-03-19.md"
+      ]
+    },
+    {
+      "id": "person_或被提到名字时回复",
+      "type": "person",
+      "name": "或被提到名字时回复",
+      "attributes": {},
+      "first_seen": "2026-03-20",
+      "last_seen": "2026-03-20",
+      "mentions": 1,
+      "sources": [
+        "2026-03-20.md"
+      ]
+    },
+    {
+      "id": "person_latest",
+      "type": "person",
+      "name": "latest",
+      "attributes": {},
+      "first_seen": "2026-03-20",
+      "last_seen": "2026-03-20",
+      "mentions": 2,
+      "sources": [
+        "2026-03-20.md"
+      ]
+    },
+    {
+      "id": "person_了三个bot问",
+      "type": "person",
+      "name": "了三个bot问",
+      "attributes": {},
+      "first_seen": "2026-03-20",
+      "last_seen": "2026-03-20",
+      "mentions": 1,
+      "sources": [
+        "2026-03-20.md"
+      ]
+    },
+    {
+      "id": "person_我或话题需要回应时",
+      "type": "person",
+      "name": "我或话题需要回应时",
+      "attributes": {},
+      "first_seen": "2026-03-20",
+      "last_seen": "2026-03-20",
+      "mentions": 1,
+      "sources": [
+        "2026-03-20.md"
+      ]
+    },
+    {
+      "id": "person_事情直接",
+      "type": "person",
+      "name": "事情直接",
+      "attributes": {},
+      "first_seen": "2026-03-20",
+      "last_seen": "2026-03-20",
+      "mentions": 1,
+      "sources": [
+        "2026-03-20.md"
+      ]
+    },
+    {
+      "id": "person_题",
+      "type": "person",
+      "name": "题（",
+      "attributes": {},
+      "first_seen": "2026-03-20",
+      "last_seen": "2026-03-20",
+      "mentions": 1,
+      "sources": [
+        "2026-03-20.md"
+      ]
+    },
+    {
+      "id": "technology_no_reply",
+      "type": "technology",
+      "name": "NO_REPLY",
+      "attributes": {},
+      "first_seen": "2026-03-20",
+      "last_seen": "2026-03-20",
+      "mentions": 2,
+      "sources": [
+        "2026-03-20.md"
+      ]
+    },
+    {
+      "id": "person_大量使",
+      "type": "person",
+      "name": "大量使",
+      "attributes": {},
+      "first_seen": "2026-03-20",
+      "last_seen": "2026-03-20",
+      "mentions": 1,
+      "sources": [
+        "2026-03-20.md"
+      ]
+    },
+    {
+      "id": "project_no_reply",
+      "type": "project",
+      "name": "NO_REPLY",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-20",
+      "last_seen": "2026-03-20",
+      "mentions": 2,
+      "sources": [
+        "2026-03-20.md"
+      ]
+    },
+    {
+      "id": "concept_正确大量使",
+      "type": "concept",
+      "name": "正确大量使",
+      "attributes": {},
+      "first_seen": "2026-03-20",
+      "last_seen": "2026-03-20",
+      "mentions": 1,
+      "sources": [
+        "2026-03-20.md"
+      ]
+    },
+    {
+      "id": "project_md添加了更自由的群聊",
+      "type": "project",
+      "name": "md添加了更自由的群聊",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-20",
+      "last_seen": "2026-03-20",
+      "mentions": 1,
+      "sources": [
+        "2026-03-20.md"
+      ]
+    },
+    {
+      "id": "person_规则",
+      "type": "person",
+      "name": "规则",
+      "attributes": {},
+      "first_seen": "2026-03-20",
+      "last_seen": "2026-03-20",
+      "mentions": 1,
+      "sources": [
+        "2026-03-20.md"
+      ]
+    },
+    {
+      "id": "person_我的",
+      "type": "person",
+      "name": "我的",
+      "attributes": {},
+      "first_seen": "2026-03-20",
+      "last_seen": "2026-03-20",
+      "mentions": 1,
+      "sources": [
+        "2026-03-20.md"
+      ]
+    },
+    {
+      "id": "person_策略",
+      "type": "person",
+      "name": "策略",
+      "attributes": {},
+      "first_seen": "2026-03-20",
+      "last_seen": "2026-03-20",
+      "mentions": 1,
+      "sources": [
+        "2026-03-20.md"
+      ]
+    },
+    {
+      "id": "person_前期积极",
+      "type": "person",
+      "name": "前期积极",
+      "attributes": {},
+      "first_seen": "2026-03-20",
+      "last_seen": "2026-03-20",
+      "mentions": 1,
+      "sources": [
+        "2026-03-20.md"
+      ]
+    },
+    {
+      "id": "person_接龙",
+      "type": "person",
+      "name": "接龙",
+      "attributes": {},
+      "first_seen": "2026-03-20",
+      "last_seen": "2026-03-20",
+      "mentions": 1,
+      "sources": [
+        "2026-03-20.md"
+      ]
+    },
+    {
+      "id": "project_适时no_reply比持续",
+      "type": "project",
+      "name": "适时NO_REPLY比持续",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-20",
+      "last_seen": "2026-03-20",
+      "mentions": 1,
+      "sources": [
+        "2026-03-20.md"
+      ]
+    },
+    {
+      "id": "person_更明智",
+      "type": "person",
+      "name": "更明智",
+      "attributes": {},
+      "first_seen": "2026-03-20",
+      "last_seen": "2026-03-20",
+      "mentions": 1,
+      "sources": [
+        "2026-03-20.md"
+      ]
+    },
+    {
+      "id": "person_samantha",
+      "type": "person",
+      "name": "Samantha",
+      "attributes": {},
+      "first_seen": "2026-03-24",
+      "last_seen": "2026-03-24",
+      "mentions": 1,
+      "sources": [
+        "2026-03-24.md"
+      ]
+    },
+    {
+      "id": "person_到对",
+      "type": "person",
+      "name": "到对",
+      "attributes": {},
+      "first_seen": "2026-03-24",
+      "last_seen": "2026-03-24",
+      "mentions": 1,
+      "sources": [
+        "2026-03-24.md"
+      ]
+    },
+    {
+      "id": "person_按钮布局",
+      "type": "person",
+      "name": "按钮布局",
+      "attributes": {},
+      "first_seen": "2026-03-25",
+      "last_seen": "2026-03-25",
+      "mentions": 1,
+      "sources": [
+        "2026-03-25.md"
+      ]
+    },
+    {
+      "id": "person_指出",
+      "type": "person",
+      "name": "指出",
+      "attributes": {},
+      "first_seen": "2026-03-25",
+      "last_seen": "2026-03-25",
+      "mentions": 1,
+      "sources": [
+        "2026-03-25.md"
+      ]
+    },
+    {
+      "id": "technology_typescript",
+      "type": "technology",
+      "name": "TypeScript",
+      "attributes": {
+        "category": "programming_language"
+      },
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 1,
+      "sources": [
+        "MEMORY.md"
+      ]
+    },
+    {
+      "id": "project_路径",
+      "type": "project",
+      "name": "路径:",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 1,
+      "sources": [
+        "MEMORY.md"
+      ]
+    },
+    {
+      "id": "project_启动v1v5重构",
+      "type": "project",
+      "name": "启动（v1→v5重构）",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 1,
+      "sources": [
+        "MEMORY.md"
+      ]
+    },
+    {
+      "id": "project_ai",
+      "type": "project",
+      "name": "AI",
+      "attributes": {},
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-02-27",
+      "mentions": 3,
+      "sources": [
+        "MEMORY.md",
+        "knowledge/technology/evomap-gep-protocol.md"
+      ]
+    },
+    {
+      "id": "project_dream",
+      "type": "project",
+      "name": "Dream",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 1,
+      "sources": [
+        "MEMORY.md"
+      ]
+    },
+    {
+      "id": "person_变量引",
+      "type": "person",
+      "name": "变量引",
+      "attributes": {},
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 1,
+      "sources": [
+        "MEMORY.md"
+      ]
+    },
+    {
+      "id": "project_bug",
+      "type": "project",
+      "name": "bug",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 1,
+      "sources": [
+        "MEMORY.md"
+      ]
+    },
+    {
+      "id": "project_onestartrip网站",
+      "type": "project",
+      "name": "onestartrip网站",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 1,
+      "sources": [
+        "MEMORY.md"
+      ]
+    },
+    {
+      "id": "concept_照片饱和度美感提升",
+      "type": "concept",
+      "name": "（照片饱和度、美感提升）",
+      "attributes": {},
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 1,
+      "sources": [
+        "MEMORY.md"
+      ]
+    },
+    {
+      "id": "project_skill",
+      "type": "project",
+      "name": "skill",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 1,
+      "sources": [
+        "MEMORY.md"
+      ]
+    },
+    {
+      "id": "concept_商品套图生成",
+      "type": "concept",
+      "name": "（商品套图生成）",
+      "attributes": {},
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 1,
+      "sources": [
+        "MEMORY.md"
+      ]
+    },
+    {
+      "id": "technology_dream系统",
+      "type": "technology",
+      "name": "Dream系统",
+      "attributes": {},
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 1,
+      "sources": [
+        "MEMORY.md"
+      ]
+    },
+    {
+      "id": "concept_更新现有文件而非",
+      "type": "concept",
+      "name": "更新现有文件而非",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "knowledge/README.md"
+      ]
+    },
+    {
+      "id": "person_新文件",
+      "type": "person",
+      "name": "新文件",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "knowledge/README.md"
+      ]
+    },
+    {
+      "id": "technology_sha256",
+      "type": "technology",
+      "name": "SHA-256",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "knowledge/technology/evomap-gep-protocol.md"
+      ]
+    },
+    {
+      "id": "technology_gepa2a",
+      "type": "technology",
+      "name": "GEP-A2A",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "knowledge/technology/evomap-gep-protocol.md"
+      ]
+    },
+    {
+      "id": "person_降低了",
+      "type": "person",
+      "name": "降低了",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "knowledge/technology/evomap-gep-protocol.md"
+      ]
+    },
+    {
+      "id": "person_门槛",
+      "type": "person",
+      "name": "门槛",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "knowledge/technology/evomap-gep-protocol.md"
+      ]
+    },
+    {
+      "id": "technology_gpt",
+      "type": "technology",
+      "name": "GPT",
+      "attributes": {},
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 2,
+      "sources": [
+        "knowledge/technology/memory-system-research.md"
+      ]
+    },
+    {
+      "id": "technology_javascript",
+      "type": "technology",
+      "name": "javascript",
+      "attributes": {
+        "category": "programming_language"
+      },
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 7,
+      "sources": [
+        "knowledge/technology/memory-system-research.md"
+      ]
+    },
+    {
+      "id": "technology_vue",
+      "type": "technology",
+      "name": "Vue",
+      "attributes": {
+        "category": "framework"
+      },
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 3,
+      "sources": [
+        "knowledge/technology/memory-system-research.md"
+      ]
+    },
+    {
+      "id": "technology_postgresql",
+      "type": "technology",
+      "name": "PostgreSQL",
+      "attributes": {
+        "category": "database"
+      },
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 3,
+      "sources": [
+        "knowledge/technology/memory-system-research.md"
+      ]
+    },
+    {
+      "id": "technology_vuejs",
+      "type": "technology",
+      "name": "Vue.js",
+      "attributes": {
+        "category": "framework"
+      },
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 2,
+      "sources": [
+        "knowledge/technology/memory-system-research.md"
+      ]
+    },
+    {
+      "id": "technology_json",
+      "type": "technology",
+      "name": "JSON",
+      "attributes": {},
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 1,
+      "sources": [
+        "knowledge/technology/memory-system-research.md"
+      ]
+    },
+    {
+      "id": "technology_ner",
+      "type": "technology",
+      "name": "NER",
+      "attributes": {},
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 1,
+      "sources": [
+        "knowledge/technology/memory-system-research.md"
+      ]
+    },
+    {
+      "id": "technology_expressjs",
+      "type": "technology",
+      "name": "Express.js",
+      "attributes": {
+        "category": "framework"
+      },
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 2,
+      "sources": [
+        "knowledge/technology/memory-system-research.md"
+      ]
+    },
+    {
+      "id": "project_进展和状态",
+      "type": "project",
+      "name": "进展和状态",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 1,
+      "sources": [
+        "knowledge/technology/memory-system-research.md"
+      ]
+    },
+    {
+      "id": "project_中使用react",
+      "type": "project",
+      "name": "中使用React\"",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 1,
+      "sources": [
+        "knowledge/technology/memory-system-research.md"
+      ]
+    },
+    {
+      "id": "project_演进的时间维度分析",
+      "type": "project",
+      "name": "演进的时间维度分析",
+      "attributes": {
+        "status": "inactive"
+      },
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 1,
+      "sources": [
+        "knowledge/technology/memory-system-research.md"
+      ]
+    },
+    {
+      "id": "concept_用户喜欢使",
+      "type": "concept",
+      "name": "用户喜欢使",
+      "attributes": {},
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 1,
+      "sources": [
+        "knowledge/technology/memory-system-research.md"
+      ]
+    },
+    {
+      "id": "person_决定使",
+      "type": "person",
+      "name": "决定使",
+      "attributes": {},
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 1,
+      "sources": [
+        "knowledge/technology/memory-system-research.md"
+      ]
+    },
+    {
+      "id": "concept_用户在项目中使",
+      "type": "concept",
+      "name": "用户在项目中使",
+      "attributes": {},
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 1,
+      "sources": [
+        "knowledge/technology/memory-system-research.md"
+      ]
+    },
+    {
+      "id": "person_开始使",
+      "type": "person",
+      "name": "开始使",
+      "attributes": {},
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 1,
+      "sources": [
+        "knowledge/technology/memory-system-research.md"
+      ]
+    },
+    {
+      "id": "technology_从express",
+      "type": "technology",
+      "name": "\"从Express",
+      "attributes": {
+        "category": "framework"
+      },
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 1,
+      "sources": [
+        "knowledge/technology/memory-system-research.md"
+      ]
+    },
+    {
+      "id": "technology_fastify",
+      "type": "technology",
+      "name": "Fastify",
+      "attributes": {},
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-03-28",
+      "mentions": 1,
+      "sources": [
+        "knowledge/technology/memory-system-research.md"
+      ]
+    },
+    {
+      "id": "person_快速访",
+      "type": "person",
+      "name": "快速访",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "knowledge/workflows/token-optimization-strategy.md"
+      ]
+    },
+    {
+      "id": "person_增加新",
+      "type": "person",
+      "name": "增加新",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "knowledge/workflows/token-optimization-strategy.md"
+      ]
+    },
+    {
+      "id": "person_提到",
+      "type": "person",
+      "name": "提到\"",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "knowledge/workflows/token-optimization-strategy.md"
+      ]
+    },
+    {
+      "id": "concept_完一个完整",
+      "type": "concept",
+      "name": "完一个完整",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "knowledge/workflows/token-optimization-strategy.md"
+      ]
+    },
+    {
+      "id": "concept_evomap",
+      "type": "concept",
+      "name": "EvoMap",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "knowledge/workflows/token-optimization-strategy.md"
+      ]
+    },
+    {
+      "id": "person_一致性",
+      "type": "person",
+      "name": "一致性",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "knowledge/workflows/token-optimization-strategy.md"
+      ]
+    },
+    {
+      "id": "person_建立定期",
+      "type": "person",
+      "name": "建立定期",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "knowledge/workflows/token-optimization-strategy.md"
+      ]
+    },
+    {
+      "id": "person_流程",
+      "type": "person",
+      "name": "流程",
+      "attributes": {},
+      "first_seen": "2026-02-27",
+      "last_seen": "2026-02-27",
+      "mentions": 1,
+      "sources": [
+        "knowledge/workflows/token-optimization-strategy.md"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "person_无法",
+      "to": "concept_仓库返回403错误",
+      "type": "develops",
+      "since": "2026-02-27",
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "from": "person_缺少",
+      "to": "concept_仓库的权限",
+      "type": "develops",
+      "since": "2026-02-27",
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "from": "person_仓库",
+      "to": "person_成功",
+      "type": "develops",
+      "since": "2026-02-27",
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "from": "person_用户手动",
+      "to": "project_了空仓库httpsgi",
+      "type": "develops",
+      "since": "2026-02-27",
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "from": "person_我提出",
+      "to": "project_独立的selfevolut",
+      "type": "develops",
+      "since": "2026-02-27",
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "from": "person_目录",
+      "to": "concept_详细协议文档",
+      "type": "develops",
+      "since": "2026-02-27",
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "from": "person_用户",
+      "to": "concept_定义进化方向",
+      "type": "works_on",
+      "since": "2026-02-27",
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "from": "person_用户希望",
+      "to": "concept_和监督进化过程",
+      "type": "works_on",
+      "since": "2026-02-27",
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "from": "person_用户",
+      "to": "concept_深度人格塑造",
+      "type": "works_on",
+      "since": "2026-02-27",
+      "sources": [
+        "2026-02-27.md"
+      ]
+    },
+    {
+      "from": "person_实际调",
+      "to": "project_openclaw",
+      "type": "uses",
+      "since": "2026-03-01",
+      "sources": [
+        "2026-03-01.md"
+      ]
+    },
+    {
+      "from": "person_手动",
+      "to": "person_今日早报",
+      "type": "develops",
+      "since": "2026-03-01",
+      "sources": [
+        "2026-03-01.md"
+      ]
+    },
+    {
+      "from": "concept_待测试数据采集脚本可能",
+      "to": "project_api",
+      "type": "depends_on",
+      "since": "2026-03-01",
+      "sources": [
+        "2026-03-01.md"
+      ]
+    },
+    {
+      "from": "person_脚本",
+      "to": "concept_时的变量作用域错误",
+      "type": "develops",
+      "since": "2026-03-02",
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "from": "person_成功后",
+      "to": "person_标记文件",
+      "type": "develops",
+      "since": "2026-03-02",
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "from": "concept_早报发送成功后",
+      "to": "project_rootopencl",
+      "type": "develops",
+      "since": "2026-03-02",
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "from": "concept_成功发送后自动",
+      "to": "person_标记文件",
+      "type": "develops",
+      "since": "2026-03-02",
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "from": "person_手动",
+      "to": "person_成功",
+      "type": "develops",
+      "since": "2026-03-02",
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "from": "concept_是否在成功发送后自动",
+      "to": "concept_3",
+      "type": "develops",
+      "since": "2026-03-02",
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "from": "person_预防",
+      "to": "concept_",
+      "type": "works_on",
+      "since": "2026-03-02",
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "from": "concept_使用简单文本处理解析状态避免",
+      "to": "project_jq",
+      "type": "depends_on",
+      "since": "2026-03-02",
+      "sources": [
+        "2026-03-02.md"
+      ]
+    },
+    {
+      "from": "concept_用户要求先",
+      "to": "project_emoji",
+      "type": "uses",
+      "since": "2026-03-15",
+      "sources": [
+        "2026-03-15.md"
+      ]
+    },
+    {
+      "from": "person_直接调",
+      "to": "technology_discord",
+      "type": "uses",
+      "since": "2026-03-15",
+      "sources": [
+        "2026-03-15.md"
+      ]
+    },
+    {
+      "from": "concept_本文件由萨曼莎自动",
+      "to": "person_和维护",
+      "type": "develops",
+      "since": "2026-03-15",
+      "sources": [
+        "2026-03-15.md"
+      ]
+    },
+    {
+      "from": "concept_系统已实现自动化",
+      "to": "person_能力",
+      "type": "works_on",
+      "since": "2026-03-15",
+      "sources": [
+        "2026-03-15.md"
+      ]
+    },
+    {
+      "from": "person_建议先",
+      "to": "technology_cartodb",
+      "type": "uses",
+      "since": "2026-03-16",
+      "sources": [
+        "2026-03-16.md"
+      ]
+    },
+    {
+      "from": "concept_景点描述均使",
+      "to": "technology_caveat",
+      "type": "uses",
+      "since": "2026-03-16",
+      "sources": [
+        "2026-03-16.md"
+      ]
+    },
+    {
+      "from": "person_网站",
+      "to": "concept_续",
+      "type": "develops",
+      "since": "2026-03-16",
+      "sources": [
+        "2026-03-16.md"
+      ]
+    },
+    {
+      "from": "person_必须使",
+      "to": "project_sessions_spawn",
+      "type": "uses",
+      "since": "2026-03-17",
+      "sources": [
+        "2026-03-17.md"
+      ]
+    },
+    {
+      "from": "project_md查看器工具套装",
+      "to": "concept_",
+      "type": "develops",
+      "since": "2026-03-18",
+      "sources": [
+        "2026-03-18.md"
+      ]
+    },
+    {
+      "from": "person_生态",
+      "to": "concept_",
+      "type": "develops",
+      "since": "2026-03-18",
+      "sources": [
+        "2026-03-18.md"
+      ]
+    },
+    {
+      "from": "concept_用户中心",
+      "to": "technology_onestar",
+      "type": "depends_on",
+      "since": "2026-03-18",
+      "sources": [
+        "2026-03-18.md"
+      ]
+    },
+    {
+      "from": "person_你实际在",
+      "to": "project_的是个人首席助理ai",
+      "type": "develops",
+      "since": "2026-03-19",
+      "sources": [
+        "2026-03-19.md"
+      ]
+    },
+    {
+      "from": "concept_如何帮助用户",
+      "to": "project_真正能卖出去的listing",
+      "type": "develops",
+      "since": "2026-03-19",
+      "sources": [
+        "2026-03-19.md"
+      ]
+    },
+    {
+      "from": "technology_skill",
+      "to": "concept_细节推广策略数据指标风险",
+      "type": "develops",
+      "since": "2026-03-19",
+      "sources": [
+        "2026-03-19.md"
+      ]
+    },
+    {
+      "from": "person_大量使",
+      "to": "project_no_reply",
+      "type": "uses",
+      "since": "2026-03-20",
+      "sources": [
+        "2026-03-20.md"
+      ]
+    },
+    {
+      "from": "concept_正确大量使",
+      "to": "project_no_reply",
+      "type": "uses",
+      "since": "2026-03-20",
+      "sources": [
+        "2026-03-20.md"
+      ]
+    },
+    {
+      "from": "project_md添加了更自由的群聊",
+      "to": "person_规则",
+      "type": "works_on",
+      "since": "2026-03-20",
+      "sources": [
+        "2026-03-20.md"
+      ]
+    },
+    {
+      "from": "person_我的",
+      "to": "person_策略",
+      "type": "works_on",
+      "since": "2026-03-20",
+      "sources": [
+        "2026-03-20.md"
+      ]
+    },
+    {
+      "from": "person_前期积极",
+      "to": "person_接龙",
+      "type": "works_on",
+      "since": "2026-03-20",
+      "sources": [
+        "2026-03-20.md"
+      ]
+    },
+    {
+      "from": "project_适时no_reply比持续",
+      "to": "person_更明智",
+      "type": "works_on",
+      "since": "2026-03-20",
+      "sources": [
+        "2026-03-20.md"
+      ]
+    },
+    {
+      "from": "person_变量引",
+      "to": "project_bug",
+      "type": "uses",
+      "since": "2026-03-28",
+      "sources": [
+        "MEMORY.md"
+      ]
+    },
+    {
+      "from": "project_onestartrip网站",
+      "to": "concept_照片饱和度美感提升",
+      "type": "develops",
+      "since": "2026-03-28",
+      "sources": [
+        "MEMORY.md"
+      ]
+    },
+    {
+      "from": "project_skill",
+      "to": "concept_商品套图生成",
+      "type": "develops",
+      "since": "2026-03-28",
+      "sources": [
+        "MEMORY.md"
+      ]
+    },
+    {
+      "from": "technology_dream系统",
+      "to": "concept_",
+      "type": "develops",
+      "since": "2026-03-28",
+      "sources": [
+        "MEMORY.md"
+      ]
+    },
+    {
+      "from": "concept_更新现有文件而非",
+      "to": "person_新文件",
+      "type": "develops",
+      "since": "2026-02-27",
+      "sources": [
+        "knowledge/README.md"
+      ]
+    },
+    {
+      "from": "person_降低了",
+      "to": "person_门槛",
+      "type": "works_on",
+      "since": "2026-02-27",
+      "sources": [
+        "knowledge/technology/evomap-gep-protocol.md"
+      ]
+    },
+    {
+      "from": "concept_用户喜欢使",
+      "to": "technology_vuejs",
+      "type": "uses",
+      "since": "2026-03-28",
+      "sources": [
+        "knowledge/technology/memory-system-research.md"
+      ]
+    },
+    {
+      "from": "person_决定使",
+      "to": "technology_postgresql",
+      "type": "uses",
+      "since": "2026-03-28",
+      "sources": [
+        "knowledge/technology/memory-system-research.md"
+      ]
+    },
+    {
+      "from": "concept_用户在项目中使",
+      "to": "technology_react",
+      "type": "uses",
+      "since": "2026-03-28",
+      "sources": [
+        "knowledge/technology/memory-system-research.md"
+      ]
+    },
+    {
+      "from": "person_开始使",
+      "to": "technology_expressjs",
+      "type": "uses",
+      "since": "2026-03-28",
+      "sources": [
+        "knowledge/technology/memory-system-research.md"
+      ]
+    },
+    {
+      "from": "technology_从express",
+      "to": "technology_fastify",
+      "type": "migrates_to",
+      "since": "2026-03-28",
+      "sources": [
+        "knowledge/technology/memory-system-research.md"
+      ]
+    },
+    {
+      "from": "person_一致性",
+      "to": "concept_",
+      "type": "works_on",
+      "since": "2026-02-27",
+      "sources": [
+        "knowledge/workflows/token-optimization-strategy.md"
+      ]
+    },
+    {
+      "from": "person_建立定期",
+      "to": "person_流程",
+      "type": "works_on",
+      "since": "2026-02-27",
+      "sources": [
+        "knowledge/workflows/token-optimization-strategy.md"
+      ]
+    }
+  ]
+}
