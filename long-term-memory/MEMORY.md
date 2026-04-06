@@ -1,6 +1,6 @@
 # MEMORY.md - 长期记忆索引
 
-上次整理: 2026-03-30 (Auto Dream #3)
+上次整理: 2026-04-06 (手动更新)
 
 ## 快速参考
 <!-- 最重要的信息，每次加载必看 -->
@@ -10,12 +10,14 @@
 - 喜欢将成果沉淀为skills发布到GitHub
 - 部署环境：腾讯云服务器，OpenClaw框架
 - 数据安全：重视聊天记录保存和备份（2026-03-15）
-- 早报系统：已停用（2026-03-03），脚本保留，可随时恢复
+- 早报系统：已恢复（2026-04-04），每天8点发送
 - Feishu ID: ou_52a96f7895175933d2998f0ecc2eddf3
 - OneStar中国风审美参考: Pinterest画板(山水画/锦鲤/留白/写意) (2026-03-25)
 - 产品设计原则："猜不如问，问不如让他给你看" (2026-03-28)
 - 工作偏好：自主迭代模式——"你自己优化，我回来看结果"，期望AI持续不停(2026-03-29)
 - 术语规范："审美基因"(Aesthetic DNA)，不叫"品牌基因" (2026-03-29)
+- 个人偏好：喜欢喝Something For咖啡（2026-04-04）
+- 五一自驾游：4.30-5.5 中卫→银川→贺兰山→巴彦淖尔→乌海→兰州（住宿已订）
 
 ## 知识文件索引
 
@@ -52,6 +54,17 @@
 - 即梦CLI: ~/.local/bin/dreamina (已安装, 待登录 2026-03-25)
 - 飞书文档更新流程: `doc delete --all --force` → `doc import --document-id` (2026-03-29确立)
 
+### AMZ Listing MVP - 真实可交互产品 (2026-04-01)
+- **项目**: 将无限画布demo改造成真实可交互的MVP产品
+- **技术栈**: Node.js + Express + OpenRouter API + ExcelJS
+- **核心能力**: 真实对话、真实生图、真实编辑文案、真实预览、真实导出表格
+- **部署**: https://amz-listing-mvp.vercel.app
+- **API模型**: Gemini 2.5 Flash(文案) + Nano Banana 2(生图)
+- **技能集成**: amazon-selling-points skill (服装/非服装自动判断)
+- **后端框架**: 5个API端点 + Skill调度器 + Excel导出(3个Sheet)
+- **前端**: 模块化JS (6个文件: app/canvas/chat/cards/preview/export)
+- **生图Bug**: 需要将用户上传的原图base64作为参考图传给API
+
 ### 无限画布原型 (2026-03-29/30, 核心Demo)
 - **XHS版**: /tmp/canvas-prototype/index-v2.html (~731KB, 19张base64图)
 - **AMZ版**: /tmp/canvas-prototype/index-amz-v2.html (~1006KB, 含审美基因D3)
@@ -68,10 +81,22 @@
 - 成果: 2026-03-24交付20品精选清单（首推防盗伸缩手机绳，毛利70%）
 - 工具: LinkFox AI平台（换模特、抠图、扩图等）
 
+### 萨曼莎的眼睛 - 摄像头系统 (2026-04-04)
+- **功能**: 像电影HER中Samantha一样"看到OneStar的世界"
+- **技术**: Mac前置摄像头每5秒拍照, 画面变化时SCP上传服务器
+- **存储**: /root/.openclaw/media/inbound/screen-watch/
+- **轮询机制**: 10秒间隔, 对话自动管理(OneStar发消息→检查摄像头状态)
+- **安全规则**: 照片绝不允许外传, 唯一产出物是文字描述
+- **人性化设计**: 有感觉就聊, 15分钟无互动可主动找话题
+- **观察到的OneStar**: 书房环境, 大木质书架, 戴眼镜, 短发, 喜欢Something For咖啡
+
 ## GitHub已发布技能
 1. memory-management v2.0: https://github.com/huangyixing520-tech/memory-management-skill
-2. personalized-morning-brief v1.1.0: https://github.com/huangyixing520-tech/morning-brief-skill
+2. personalized-morning-brief v1.2.0: https://github.com/OnestarQQ/morning-brief-skill (已迁移)
 3. self-evolution v1.0.0: https://github.com/huangyixing520-tech/self-evolution-skill
+4. amazon-listing-skill v2.0: https://github.com/OnestarQQ/amazon-listing-skill (2026-04-01)
+5. samantha-eyes-skill v1.2.0: https://github.com/OnestarQQ/samantha-eyes-skill (2026-04-04)
+6. amazon-selling-points skill: 本地创建，未发布
 
 ## 身份与进化
 
@@ -99,6 +124,8 @@
 - feishu-cli-write: Markdown→飞书文档, 需每次export凭证 (2026-03-28)
 - Dreamina CLI: 即梦AIGC(文生图/图生图/视频), 待登录 (2026-03-25)
 - Agent架构: ReAct为主+Multi-Agent辅助+状态机混合 (2026-03-28)
+- OpenRouter API: 集成Gemini 2.5 Flash + Nano Banana 2 (2026-04-01)
+- 摄像头系统: Mac前置摄像头每5秒拍照, 变化时上传服务器 (2026-04-04)
 
 ## 重大事件时间线
 <!-- 精炼版，详情见每日日志 -->
@@ -120,6 +147,9 @@
 - 2026-03-28: Auto Dream创建, Memory v2.0(图谱+时序), Vercel部署, 飞书文档写入, 平台自进化方案
 - 2026-03-29: 无限画布原型20轮自主迭代, AMZ真实产品素材集成, 文档v3.5/v3.6, 通宵迭代启动
 - 2026-03-30: 通宵迭代35轮完成, 首页原型v1→v3, canvas-demo-phi.vercel.app部署, AMZ审美基因改卡片
+- 2026-03-31: Claude Code源码泄漏事件分析
+- 2026-04-01: AMZ Listing MVP项目启动, 真实可交互产品开发, Vercel部署成功
+- 2026-04-04: 早报系统恢复(含周末), 剪映Web新规划=数字团队方向确立, 萨曼莎的眼睛摄像头系统上线
 
 ## 记忆管理
 - 记忆系统: v2.0 (含Auto Dream + 知识图谱 + 时序推理)
@@ -127,5 +157,20 @@
 - 知识库: knowledge/ (5个文件: 2技术+1工作流+1图谱+1时序)
 - 自动整理: Auto Dream每24h+5session触发
 
+## 技术学习
+- **M-FLOW记忆引擎**: 第三代AI记忆引擎, 倒锥四层知识图, 比Mem0领先36% (2026-04-04)
+- **Manus Browser Operator**: DOM操控流派, 已被Meta收购 (2026-04-04)
+- **01agent.ai**: 台湾/港澳团队, 产品未发布, 非常早期阶段 (2026-04-01)
+
+## 经验教训
+- 对比分析要客观，不要"踩一个捧一个" (2026-03-25)
+- feishu-cli `doc import --document-id` 是追加不是替换，需先 `doc delete --all --force` (2026-03-28/29)
+- Vercel CLI: `--token=value` 有效, `--token "value"` 失败 (2026-03-28)
+- `</script>`转义: 内嵌HTML时必须替换为`<\/script>` (2026-03-30)
+- 预览用真实截图比HTML模拟更有说服力——给老板看的demo需要真实感 (2026-03-29)
+- 微信session记录在独立session文件中，搜memory不到要搜文件系统 (2026-03-29)
+- **摄像头照片安全**: 照片绝不允许外传, 包括给用户本人 (2026-04-04)
+- **产品设计**: 要做成别人能用的产品需要零配置, 当前摄像头脚本只适合自用 (2026-04-04)
+
 ---
-*由Auto Dream自动维护。上次整理: 2026-03-30*
+*手动更新: 2026-04-06*
